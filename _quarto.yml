@@ -7,7 +7,7 @@ website:
   site-url: "https://i-adopt.github.io/"
   repo-url: "https://github.com/i-adopt/i-adopt.github.io"
   repo-actions: [edit, issue]
-  favicon: img/variable.png
+  favicon: img/LogoSquare.png
   
   navbar:
     title: false
