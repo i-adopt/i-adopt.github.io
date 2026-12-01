@@ -56,11 +56,25 @@
     "text": "Here we publish instruction material to be shared."
   },
   {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "I-ADOPT Interoperability Framework Initiative",
     "section": "",
-    "text": "How to Subscribe to the I-ADOPT RSS Feed:\nFollow these simple steps to subscribe to updates using your mobile RSS reader app (such as Feedly, NetNewsWire, Inoreader, or Reeder): a) Copy the RSS feed web address to your phone’s clipboard: https://i-adopt.github.io/news.xml; b) Launch your preferred RSS app on your mobile device; c) Tap the “+” (Add) button, “Add Subscription”, or the search icon in the menu/sidebar; d) Paste https://i-adopt.github.io/news.xml into the URL search bar, select the feed, and tap Add or Subscribe.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nWebsite updates\n\n\n\nNews\n\n\n\n\n\n\n\n\n\n\n\nOct 13, 2026\n\n\nMarvin Friedl\n\n\n\n\n\nNo matching items"
+    "text": "Initiated by the Research Data Alliance’s I-ADOPT Working Group, the I-ADOPT Interoperability Framework is being further specified and implemented under the patronage of the GO FAIR Foundation, in collaboration with a broad community of international partners. Learn more on our About page."
+  },
+  {
+    "objectID": "index.html#understanding-i-adopt",
+    "href": "index.html#understanding-i-adopt",
+    "title": "I-ADOPT Interoperability Framework Initiative",
+    "section": "Understanding I-ADOPT",
+    "text": "Understanding I-ADOPT\nWatch this video for a quick overview of the I-ADOPT framework. \nThe main goal of I-ADOPT is to make descriptions of observable properties more Findable, Accessible, Interoperable, and Reusable (FAIR).\nApplying the I-ADOPT Framework involves:\n\ndecomposing the variable in atomic components\nassigning a description role for each component\nannotating each component with concepts from terminologies\n\n\nThis I-ADOPT decomposition and annotation exercise should result in a variable concept with its associated concepts as machine-interpretable RDF - turtle file and ideally get a persistent identifier.\nExplore this presentation to understand how to decompose a variable."
+  },
+  {
+    "objectID": "index.html#contribute",
+    "href": "index.html#contribute",
+    "title": "I-ADOPT Interoperability Framework Initiative",
+    "section": "Contribute",
+    "text": "Contribute\nYou can contribute to I-ADOPT by participating at our regular calls and by providing your variable description to our github repository."
   },
   {
     "objectID": "roadmap.html",
@@ -210,25 +224,11 @@
     "text": "Online I-ADOPT Service\n\nAccess the Service: Visit the I-ADOPT Variable Description Service\nVisualize, edit, prepare, and export Turtle without an account\nSign in to decompose variable definitions via the LLM-supported service and publish or retract nanopublications (for the moment only by invitation).\nMore features to come. Stay tuned!"
   },
   {
-    "objectID": "overview.html",
-    "href": "overview.html",
-    "title": "I-ADOPT Interoperability Framework Initiative",
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News",
     "section": "",
-    "text": "Initiated by the Research Data Alliance’s I-ADOPT Working Group, the I-ADOPT Interoperability Framework is being further specified and implemented under the patronage of the GO FAIR Foundation, in collaboration with a broad community of international partners. Learn more on our About page."
-  },
-  {
-    "objectID": "overview.html#understanding-i-adopt",
-    "href": "overview.html#understanding-i-adopt",
-    "title": "I-ADOPT Interoperability Framework Initiative",
-    "section": "Understanding I-ADOPT",
-    "text": "Understanding I-ADOPT\nWatch this video for a quick overview of the I-ADOPT framework. \nThe main goal of I-ADOPT is to make descriptions of observable properties more Findable, Accessible, Interoperable, and Reusable (FAIR).\nApplying the I-ADOPT Framework involves:\n\ndecomposing the variable in atomic components\nassigning a description role for each component\nannotating each component with concepts from terminologies\n\n\nThis I-ADOPT decomposition and annotation exercise should result in a variable concept with its associated concepts as machine-interpretable RDF - turtle file and ideally get a persistent identifier.\nExplore this presentation to understand how to decompose a variable."
-  },
-  {
-    "objectID": "overview.html#contribute",
-    "href": "overview.html#contribute",
-    "title": "I-ADOPT Interoperability Framework Initiative",
-    "section": "Contribute",
-    "text": "Contribute\nYou can contribute to I-ADOPT by participating at our regular calls and by providing your variable description to our github repository."
+    "text": "How to Subscribe to the I-ADOPT RSS Feed:\nFollow these simple steps to subscribe to updates using your mobile RSS reader app (such as Feedly, NetNewsWire, Inoreader, or Reeder): a) Copy the RSS feed web address to your phone’s clipboard: https://i-adopt.github.io/news.xml; b) Launch your preferred RSS app on your mobile device; c) Tap the “+” (Add) button, “Add Subscription”, or the search icon in the menu/sidebar; d) Paste https://i-adopt.github.io/news.xml into the URL search bar, select the feed, and tap Add or Subscribe.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nWebsite updates\n\n\n\nNews\n\n\n\n\n\n\n\n\n\n\n\nOct 13, 2026\n\n\nMarvin Friedl\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "material/service.html",
