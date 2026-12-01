@@ -14,7 +14,7 @@ website:
     logo: img/variable.png
     left:
       - text: Overview
-        href: overview.qmd
+        href: index.qmd
       - text: Resources
         href: resources.qmd
       - text: Roadmap
